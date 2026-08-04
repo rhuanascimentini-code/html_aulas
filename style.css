@@ -1,13 +1,33 @@
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap');
 
-*{
+* {
     text-decoration: underline;
-    font-family: "Bitcount Prop Single" , sans-serif; 
+    font-family: "Bitcount Prop Single", sans-serif;
+    margin: 0;
+    padding: 0
 }
+
 p {
     color: #a9a9a9
 }
-table, th, td {border:1px solid black;
+
+table,
+th,
+td {
+    border: 1px solid black;
     border-collapse: collapse;
     margin: 50px;
 
+    nav {
+        background-color: aqua;
+        padding: 1rem;
+        position: sticky;
+        top: 0;
+    }
+    #img-mupet {
+        opacity: 0.5;
+    }
+
+    #img-mupet:hover {
+        opacity: 1;
+    }
